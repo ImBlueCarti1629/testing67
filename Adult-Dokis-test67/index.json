@@ -1,0 +1,2626 @@
+{
+  "$schema": "https://raw.githubusercontent.com/edave64/doki-doki-dialog-generator-pack-format/master/src/v2/schema.json",
+  "version": "2.0",
+  "packId": "williansx.adult.dokis.20and23",
+  "packName": "Adult Dokis - Ages 20 and 23",
+  "authors": [
+    "WillianSX"
+  ],
+  "packCredits": "Original sprites by WillianSX. DDDG conversion of supplied 20y and 23y sets.",
+  "source": "https://www.reddit.com/r/DDLC/comments/1kjf8el/ddlc_sprites_for_all_dokis_by_me/",
+  "folder": "./",
+  "characters": [
+    {
+      "id": "williansx.dokis.mc.20",
+      "label": "MC (20)",
+      "chibi": "sprites/20y-dokis/mc/chibis/1.png",
+      "size": [
+        960,
+        960
+      ],
+      "heads": {
+        "normal": {
+          "variants": [
+            [
+              "sprites/20y-dokis/mc/expressions/aa.png"
+            ],
+            [
+              "sprites/20y-dokis/mc/expressions/aaa1.png"
+            ],
+            [
+              "sprites/20y-dokis/mc/expressions/bb.png"
+            ],
+            [
+              "sprites/20y-dokis/mc/expressions/bb1.png"
+            ],
+            [
+              "sprites/20y-dokis/mc/expressions/cc.png"
+            ],
+            [
+              "sprites/20y-dokis/mc/expressions/cc1.png"
+            ],
+            [
+              "sprites/20y-dokis/mc/expressions/dd.png"
+            ],
+            [
+              "sprites/20y-dokis/mc/expressions/dd1.png"
+            ],
+            [
+              "sprites/20y-dokis/mc/expressions/ee.png"
+            ],
+            [
+              "sprites/20y-dokis/mc/expressions/ee1.png"
+            ],
+            [
+              "sprites/20y-dokis/mc/expressions/f1.png"
+            ],
+            [
+              "sprites/20y-dokis/mc/expressions/ff.png"
+            ],
+            [
+              "sprites/20y-dokis/mc/expressions/g.png"
+            ],
+            [
+              "sprites/20y-dokis/mc/expressions/h.png"
+            ],
+            [
+              "sprites/20y-dokis/mc/expressions/h1.png"
+            ],
+            [
+              "sprites/20y-dokis/mc/expressions/i.png"
+            ],
+            [
+              "sprites/20y-dokis/mc/expressions/i1.png"
+            ],
+            [
+              "sprites/20y-dokis/mc/expressions/i5.png"
+            ],
+            [
+              "sprites/20y-dokis/mc/expressions/i6.png"
+            ],
+            [
+              "sprites/20y-dokis/mc/expressions/i7.png"
+            ],
+            [
+              "sprites/20y-dokis/mc/expressions/j.png"
+            ],
+            [
+              "sprites/20y-dokis/mc/expressions/j1.png"
+            ],
+            [
+              "sprites/20y-dokis/mc/expressions/k.png"
+            ],
+            [
+              "sprites/20y-dokis/mc/expressions/k1.png"
+            ],
+            [
+              "sprites/20y-dokis/mc/expressions/l.png"
+            ],
+            [
+              "sprites/20y-dokis/mc/expressions/l1.png"
+            ],
+            [
+              "sprites/20y-dokis/mc/expressions/m.png"
+            ],
+            [
+              "sprites/20y-dokis/mc/expressions/n.png"
+            ],
+            [
+              "sprites/20y-dokis/mc/expressions/o.png"
+            ],
+            [
+              "sprites/20y-dokis/mc/expressions/p.png"
+            ],
+            [
+              "sprites/20y-dokis/mc/expressions/q.png"
+            ],
+            [
+              "sprites/20y-dokis/mc/expressions/r.png"
+            ],
+            [
+              "sprites/20y-dokis/mc/expressions/s.png"
+            ],
+            [
+              "sprites/20y-dokis/mc/expressions/t.png"
+            ],
+            [
+              "sprites/20y-dokis/mc/expressions/u.png"
+            ],
+            [
+              "sprites/20y-dokis/mc/expressions/v.png"
+            ],
+            [
+              "sprites/20y-dokis/mc/expressions/w.png"
+            ],
+            [
+              "sprites/20y-dokis/mc/expressions/x.png"
+            ],
+            [
+              "sprites/20y-dokis/mc/expressions/y.png"
+            ],
+            [
+              "sprites/20y-dokis/mc/expressions/z.png"
+            ]
+          ],
+          "previewSize": [
+            940,
+            932
+          ],
+          "previewOffset": [
+            16,
+            26
+          ]
+        }
+      },
+      "styleGroups": [
+        {
+          "id": "williansx.dokis.mc.20.styles",
+          "styleComponents": [
+            {
+              "id": "hair",
+              "label": "Hairstyle",
+              "variants": {
+                "default": "Default"
+              }
+            }
+          ],
+          "styles": [
+            {
+              "components": {
+                "hair": "default"
+              },
+              "poses": [
+                {
+                  "id": "standing",
+                  "compatibleHeads": [
+                    "normal"
+                  ],
+                  "positions": {
+                    "Variant": [
+                      [
+                        "sprites/20y-dokis/mc/poses/1a.png"
+                      ],
+                      [
+                        "sprites/20y-dokis/mc/poses/2a.png"
+                      ],
+                      [
+                        "sprites/20y-dokis/mc/poses/3a.png"
+                      ],
+                      [
+                        "sprites/20y-dokis/mc/poses/1bl.png",
+                        "sprites/20y-dokis/mc/poses/1br.png"
+                      ],
+                      [
+                        "sprites/20y-dokis/mc/poses/2bl.png",
+                        "sprites/20y-dokis/mc/poses/1br.png"
+                      ]
+                    ]
+                  },
+                  "renderCommands": [
+                    {
+                      "type": "pose-part",
+                      "part": "Variant"
+                    },
+                    {
+                      "type": "head"
+                    }
+                  ],
+                  "previewSize": [
+                    960,
+                    960
+                  ],
+                  "previewOffset": [
+                    0,
+                    0
+                  ],
+                  "size": [
+                    960,
+                    960
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "williansx.dokis.monika.20",
+      "label": "Monika (20)",
+      "chibi": "sprites/20y-dokis/monika/chibis/1.png",
+      "size": [
+        960,
+        960
+      ],
+      "heads": {
+        "normal": {
+          "variants": [
+            [
+              "sprites/20y-dokis/monika/expressions/a.png"
+            ],
+            [
+              "sprites/20y-dokis/monika/expressions/b.png"
+            ],
+            [
+              "sprites/20y-dokis/monika/expressions/c.png"
+            ],
+            [
+              "sprites/20y-dokis/monika/expressions/d.png"
+            ],
+            [
+              "sprites/20y-dokis/monika/expressions/e.png"
+            ],
+            [
+              "sprites/20y-dokis/monika/expressions/f.png"
+            ],
+            [
+              "sprites/20y-dokis/monika/expressions/g.png"
+            ],
+            [
+              "sprites/20y-dokis/monika/expressions/h.png"
+            ],
+            [
+              "sprites/20y-dokis/monika/expressions/i.png"
+            ],
+            [
+              "sprites/20y-dokis/monika/expressions/j.png"
+            ],
+            [
+              "sprites/20y-dokis/monika/expressions/k.png"
+            ],
+            [
+              "sprites/20y-dokis/monika/expressions/l.png"
+            ],
+            [
+              "sprites/20y-dokis/monika/expressions/m.png"
+            ],
+            [
+              "sprites/20y-dokis/monika/expressions/n.png"
+            ],
+            [
+              "sprites/20y-dokis/monika/expressions/o.png"
+            ],
+            [
+              "sprites/20y-dokis/monika/expressions/p.png"
+            ],
+            [
+              "sprites/20y-dokis/monika/expressions/q.png"
+            ],
+            [
+              "sprites/20y-dokis/monika/expressions/r.png"
+            ]
+          ],
+          "previewSize": [
+            408,
+            359
+          ],
+          "previewOffset": [
+            247,
+            12
+          ]
+        }
+      },
+      "styleGroups": [
+        {
+          "id": "williansx.dokis.monika.20.styles",
+          "styleComponents": [
+            {
+              "id": "hair",
+              "label": "Hairstyle",
+              "variants": {
+                "default": "Default"
+              }
+            }
+          ],
+          "styles": [
+            {
+              "components": {
+                "hair": "default"
+              },
+              "poses": [
+                {
+                  "id": "standing",
+                  "compatibleHeads": [
+                    "normal"
+                  ],
+                  "positions": {
+                    "Variant": [
+                      [
+                        "sprites/20y-dokis/monika/poses/1a.png"
+                      ],
+                      [
+                        "sprites/20y-dokis/monika/poses/2a.png"
+                      ],
+                      [
+                        "sprites/20y-dokis/monika/poses/3a.png"
+                      ],
+                      [
+                        "sprites/20y-dokis/monika/poses/5a.png"
+                      ],
+                      [
+                        "sprites/20y-dokis/monika/poses/1bl.png",
+                        "sprites/20y-dokis/monika/poses/1br.png"
+                      ],
+                      [
+                        "sprites/20y-dokis/monika/poses/1bl.png",
+                        "sprites/20y-dokis/monika/poses/2br.png"
+                      ],
+                      [
+                        "sprites/20y-dokis/monika/poses/1bl.png",
+                        "sprites/20y-dokis/monika/poses/3r.png"
+                      ],
+                      [
+                        "sprites/20y-dokis/monika/poses/2bl.png",
+                        "sprites/20y-dokis/monika/poses/1br.png"
+                      ],
+                      [
+                        "sprites/20y-dokis/monika/poses/2bl.png",
+                        "sprites/20y-dokis/monika/poses/2br.png"
+                      ],
+                      [
+                        "sprites/20y-dokis/monika/poses/2bl.png",
+                        "sprites/20y-dokis/monika/poses/3r.png"
+                      ],
+                      [
+                        "sprites/20y-dokis/monika/poses/3l.png",
+                        "sprites/20y-dokis/monika/poses/1br.png"
+                      ],
+                      [
+                        "sprites/20y-dokis/monika/poses/3l.png",
+                        "sprites/20y-dokis/monika/poses/2br.png"
+                      ],
+                      [
+                        "sprites/20y-dokis/monika/poses/3l.png",
+                        "sprites/20y-dokis/monika/poses/3r.png"
+                      ]
+                    ]
+                  },
+                  "renderCommands": [
+                    {
+                      "type": "pose-part",
+                      "part": "Variant"
+                    },
+                    {
+                      "type": "head"
+                    }
+                  ],
+                  "previewSize": [
+                    960,
+                    960
+                  ],
+                  "previewOffset": [
+                    0,
+                    0
+                  ],
+                  "size": [
+                    960,
+                    960
+                  ]
+                },
+                {
+                  "id": "special",
+                  "compatibleHeads": [],
+                  "positions": {
+                    "Variant": [
+                      [
+                        "sprites/20y-dokis/monika/poses/4a.png"
+                      ],
+                      [
+                        "sprites/20y-dokis/monika/poses/4b.png"
+                      ]
+                    ]
+                  },
+                  "renderCommands": [
+                    {
+                      "type": "pose-part",
+                      "part": "Variant"
+                    }
+                  ],
+                  "previewSize": [
+                    960,
+                    960
+                  ],
+                  "previewOffset": [
+                    0,
+                    0
+                  ],
+                  "size": [
+                    960,
+                    960
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "williansx.dokis.sayori.20",
+      "label": "Sayori (20)",
+      "chibi": "sprites/20y-dokis/sayori/chibis/1.png",
+      "size": [
+        960,
+        960
+      ],
+      "heads": {
+        "normal": {
+          "variants": [
+            [
+              "sprites/20y-dokis/sayori/expressions/a.png"
+            ],
+            [
+              "sprites/20y-dokis/sayori/expressions/b.png"
+            ],
+            [
+              "sprites/20y-dokis/sayori/expressions/c.png"
+            ],
+            [
+              "sprites/20y-dokis/sayori/expressions/d.png"
+            ],
+            [
+              "sprites/20y-dokis/sayori/expressions/e.png"
+            ],
+            [
+              "sprites/20y-dokis/sayori/expressions/f.png"
+            ],
+            [
+              "sprites/20y-dokis/sayori/expressions/g.png"
+            ],
+            [
+              "sprites/20y-dokis/sayori/expressions/h.png"
+            ],
+            [
+              "sprites/20y-dokis/sayori/expressions/j.png"
+            ],
+            [
+              "sprites/20y-dokis/sayori/expressions/k.png"
+            ],
+            [
+              "sprites/20y-dokis/sayori/expressions/l.png"
+            ],
+            [
+              "sprites/20y-dokis/sayori/expressions/m.png"
+            ],
+            [
+              "sprites/20y-dokis/sayori/expressions/n.png"
+            ],
+            [
+              "sprites/20y-dokis/sayori/expressions/o.png"
+            ],
+            [
+              "sprites/20y-dokis/sayori/expressions/p.png"
+            ],
+            [
+              "sprites/20y-dokis/sayori/expressions/q.png"
+            ],
+            [
+              "sprites/20y-dokis/sayori/expressions/s.png"
+            ],
+            [
+              "sprites/20y-dokis/sayori/expressions/t.png"
+            ],
+            [
+              "sprites/20y-dokis/sayori/expressions/u.png"
+            ],
+            [
+              "sprites/20y-dokis/sayori/expressions/v.png"
+            ],
+            [
+              "sprites/20y-dokis/sayori/expressions/w.png"
+            ],
+            [
+              "sprites/20y-dokis/sayori/expressions/x.png"
+            ],
+            [
+              "sprites/20y-dokis/sayori/expressions/y.png"
+            ]
+          ],
+          "previewSize": [
+            960,
+            960
+          ],
+          "previewOffset": [
+            0,
+            0
+          ]
+        }
+      },
+      "styleGroups": [
+        {
+          "id": "williansx.dokis.sayori.20.styles",
+          "styleComponents": [
+            {
+              "id": "hair",
+              "label": "Hairstyle",
+              "variants": {
+                "default": "Default"
+              }
+            }
+          ],
+          "styles": [
+            {
+              "components": {
+                "hair": "default"
+              },
+              "poses": [
+                {
+                  "id": "standing",
+                  "compatibleHeads": [
+                    "normal"
+                  ],
+                  "positions": {
+                    "Variant": [
+                      [
+                        "sprites/20y-dokis/sayori/poses/1a.png"
+                      ],
+                      [
+                        "sprites/20y-dokis/sayori/poses/2a.png"
+                      ],
+                      [
+                        "sprites/20y-dokis/sayori/poses/4a.png"
+                      ],
+                      [
+                        "sprites/20y-dokis/sayori/poses/1bl.png",
+                        "sprites/20y-dokis/sayori/poses/1br.png"
+                      ],
+                      [
+                        "sprites/20y-dokis/sayori/poses/1bl.png",
+                        "sprites/20y-dokis/sayori/poses/2br.png"
+                      ],
+                      [
+                        "sprites/20y-dokis/sayori/poses/2bl.png",
+                        "sprites/20y-dokis/sayori/poses/1br.png"
+                      ],
+                      [
+                        "sprites/20y-dokis/sayori/poses/2bl.png",
+                        "sprites/20y-dokis/sayori/poses/2br.png"
+                      ]
+                    ]
+                  },
+                  "renderCommands": [
+                    {
+                      "type": "pose-part",
+                      "part": "Variant"
+                    },
+                    {
+                      "type": "head"
+                    }
+                  ],
+                  "previewSize": [
+                    960,
+                    960
+                  ],
+                  "previewOffset": [
+                    0,
+                    0
+                  ],
+                  "size": [
+                    960,
+                    960
+                  ]
+                },
+                {
+                  "id": "special",
+                  "compatibleHeads": [],
+                  "positions": {
+                    "Variant": [
+                      [
+                        "sprites/20y-dokis/sayori/poses/3a.png"
+                      ],
+                      [
+                        "sprites/20y-dokis/sayori/poses/3b.png"
+                      ],
+                      [
+                        "sprites/20y-dokis/sayori/poses/3c.png"
+                      ],
+                      [
+                        "sprites/20y-dokis/sayori/poses/3d.png"
+                      ]
+                    ]
+                  },
+                  "renderCommands": [
+                    {
+                      "type": "pose-part",
+                      "part": "Variant"
+                    }
+                  ],
+                  "previewSize": [
+                    960,
+                    960
+                  ],
+                  "previewOffset": [
+                    0,
+                    0
+                  ],
+                  "size": [
+                    960,
+                    960
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "williansx.dokis.yuri.20",
+      "label": "Yuri (20)",
+      "chibi": "sprites/20y-dokis/yuri/chibis/1.png",
+      "size": [
+        960,
+        960
+      ],
+      "heads": {
+        "normal": {
+          "variants": [
+            [
+              "sprites/20y-dokis/yuri/expressions/a.png"
+            ],
+            [
+              "sprites/20y-dokis/yuri/expressions/a2.png"
+            ],
+            [
+              "sprites/20y-dokis/yuri/expressions/b.png"
+            ],
+            [
+              "sprites/20y-dokis/yuri/expressions/b2.png"
+            ],
+            [
+              "sprites/20y-dokis/yuri/expressions/c.png"
+            ],
+            [
+              "sprites/20y-dokis/yuri/expressions/c2.png"
+            ],
+            [
+              "sprites/20y-dokis/yuri/expressions/d.png"
+            ],
+            [
+              "sprites/20y-dokis/yuri/expressions/d2.png"
+            ],
+            [
+              "sprites/20y-dokis/yuri/expressions/e.png"
+            ],
+            [
+              "sprites/20y-dokis/yuri/expressions/e2.png"
+            ],
+            [
+              "sprites/20y-dokis/yuri/expressions/f.png"
+            ],
+            [
+              "sprites/20y-dokis/yuri/expressions/g.png"
+            ],
+            [
+              "sprites/20y-dokis/yuri/expressions/h.png"
+            ],
+            [
+              "sprites/20y-dokis/yuri/expressions/i.png"
+            ],
+            [
+              "sprites/20y-dokis/yuri/expressions/j.png"
+            ],
+            [
+              "sprites/20y-dokis/yuri/expressions/k-old.png"
+            ],
+            [
+              "sprites/20y-dokis/yuri/expressions/k.png"
+            ],
+            [
+              "sprites/20y-dokis/yuri/expressions/l-old.png"
+            ],
+            [
+              "sprites/20y-dokis/yuri/expressions/l.png"
+            ],
+            [
+              "sprites/20y-dokis/yuri/expressions/m-old.png"
+            ],
+            [
+              "sprites/20y-dokis/yuri/expressions/m.png"
+            ],
+            [
+              "sprites/20y-dokis/yuri/expressions/n.png"
+            ],
+            [
+              "sprites/20y-dokis/yuri/expressions/o.png"
+            ],
+            [
+              "sprites/20y-dokis/yuri/expressions/p.png"
+            ],
+            [
+              "sprites/20y-dokis/yuri/expressions/q.png"
+            ],
+            [
+              "sprites/20y-dokis/yuri/expressions/r.png"
+            ],
+            [
+              "sprites/20y-dokis/yuri/expressions/s.png"
+            ],
+            [
+              "sprites/20y-dokis/yuri/expressions/t.png"
+            ],
+            [
+              "sprites/20y-dokis/yuri/expressions/u.png"
+            ],
+            [
+              "sprites/20y-dokis/yuri/expressions/v.png"
+            ],
+            [
+              "sprites/20y-dokis/yuri/expressions/w.png"
+            ],
+            [
+              "sprites/20y-dokis/yuri/expressions/y1.png"
+            ],
+            [
+              "sprites/20y-dokis/yuri/expressions/y2.png"
+            ],
+            [
+              "sprites/20y-dokis/yuri/expressions/y3.png"
+            ],
+            [
+              "sprites/20y-dokis/yuri/expressions/y4.png"
+            ],
+            [
+              "sprites/20y-dokis/yuri/expressions/y5.png"
+            ],
+            [
+              "sprites/20y-dokis/yuri/expressions/y6.png"
+            ],
+            [
+              "sprites/20y-dokis/yuri/expressions/y7.png"
+            ]
+          ],
+          "previewSize": [
+            338,
+            368
+          ],
+          "previewOffset": [
+            270,
+            9
+          ]
+        }
+      },
+      "styleGroups": [
+        {
+          "id": "williansx.dokis.yuri.20.styles",
+          "styleComponents": [
+            {
+              "id": "hair",
+              "label": "Hairstyle",
+              "variants": {
+                "default": "Default"
+              }
+            }
+          ],
+          "styles": [
+            {
+              "components": {
+                "hair": "default"
+              },
+              "poses": [
+                {
+                  "id": "standing",
+                  "compatibleHeads": [
+                    "normal"
+                  ],
+                  "positions": {
+                    "Variant": [
+                      [
+                        "sprites/20y-dokis/yuri/poses/1a.png"
+                      ],
+                      [
+                        "sprites/20y-dokis/yuri/poses/2a.png"
+                      ],
+                      [
+                        "sprites/20y-dokis/yuri/poses/3a.png"
+                      ],
+                      [
+                        "sprites/20y-dokis/yuri/poses/4a.png"
+                      ]
+                    ]
+                  },
+                  "renderCommands": [
+                    {
+                      "type": "pose-part",
+                      "part": "Variant"
+                    },
+                    {
+                      "type": "head"
+                    }
+                  ],
+                  "previewSize": [
+                    960,
+                    960
+                  ],
+                  "previewOffset": [
+                    0,
+                    0
+                  ],
+                  "size": [
+                    960,
+                    960
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "williansx.dokis.natsuki.20",
+      "label": "Natsuki (20)",
+      "chibi": "sprites/20y-dokis/natsuki/chibis/1.png",
+      "size": [
+        960,
+        960
+      ],
+      "heads": {
+        "normal": {
+          "variants": [
+            [
+              "sprites/20y-dokis/natsuki/expressions/a.png"
+            ],
+            [
+              "sprites/20y-dokis/natsuki/expressions/b.png"
+            ],
+            [
+              "sprites/20y-dokis/natsuki/expressions/c.png"
+            ],
+            [
+              "sprites/20y-dokis/natsuki/expressions/d.png"
+            ],
+            [
+              "sprites/20y-dokis/natsuki/expressions/e.png"
+            ],
+            [
+              "sprites/20y-dokis/natsuki/expressions/f.png"
+            ],
+            [
+              "sprites/20y-dokis/natsuki/expressions/g.png"
+            ],
+            [
+              "sprites/20y-dokis/natsuki/expressions/h.png"
+            ],
+            [
+              "sprites/20y-dokis/natsuki/expressions/i.png"
+            ],
+            [
+              "sprites/20y-dokis/natsuki/expressions/j.png"
+            ],
+            [
+              "sprites/20y-dokis/natsuki/expressions/k.png"
+            ],
+            [
+              "sprites/20y-dokis/natsuki/expressions/l.png"
+            ],
+            [
+              "sprites/20y-dokis/natsuki/expressions/m.png"
+            ],
+            [
+              "sprites/20y-dokis/natsuki/expressions/n.png"
+            ],
+            [
+              "sprites/20y-dokis/natsuki/expressions/o.png"
+            ],
+            [
+              "sprites/20y-dokis/natsuki/expressions/p.png"
+            ],
+            [
+              "sprites/20y-dokis/natsuki/expressions/q.png"
+            ],
+            [
+              "sprites/20y-dokis/natsuki/expressions/r.png"
+            ],
+            [
+              "sprites/20y-dokis/natsuki/expressions/s.png"
+            ],
+            [
+              "sprites/20y-dokis/natsuki/expressions/scream.png"
+            ],
+            [
+              "sprites/20y-dokis/natsuki/expressions/t.png"
+            ],
+            [
+              "sprites/20y-dokis/natsuki/expressions/u.png"
+            ],
+            [
+              "sprites/20y-dokis/natsuki/expressions/v.png"
+            ],
+            [
+              "sprites/20y-dokis/natsuki/expressions/w.png"
+            ],
+            [
+              "sprites/20y-dokis/natsuki/expressions/x.png"
+            ],
+            [
+              "sprites/20y-dokis/natsuki/expressions/y.png"
+            ],
+            [
+              "sprites/20y-dokis/natsuki/expressions/z.png"
+            ]
+          ],
+          "previewSize": [
+            960,
+            960
+          ],
+          "previewOffset": [
+            0,
+            0
+          ]
+        },
+        "turned": {
+          "variants": [
+            [
+              "sprites/20y-dokis/natsuki/expressions/2btc.png"
+            ],
+            [
+              "sprites/20y-dokis/natsuki/expressions/2btd.png"
+            ],
+            [
+              "sprites/20y-dokis/natsuki/expressions/2bte.png"
+            ],
+            [
+              "sprites/20y-dokis/natsuki/expressions/2btf.png"
+            ],
+            [
+              "sprites/20y-dokis/natsuki/expressions/2btg.png"
+            ],
+            [
+              "sprites/20y-dokis/natsuki/expressions/2ta.png"
+            ],
+            [
+              "sprites/20y-dokis/natsuki/expressions/2tb.png"
+            ],
+            [
+              "sprites/20y-dokis/natsuki/expressions/2th.png"
+            ],
+            [
+              "sprites/20y-dokis/natsuki/expressions/2ti.png"
+            ]
+          ],
+          "previewSize": [
+            326,
+            329
+          ],
+          "previewOffset": [
+            312,
+            152
+          ]
+        }
+      },
+      "styleGroups": [
+        {
+          "id": "williansx.dokis.natsuki.20.styles",
+          "styleComponents": [
+            {
+              "id": "hair",
+              "label": "Hairstyle",
+              "variants": {
+                "default": "Default"
+              }
+            }
+          ],
+          "styles": [
+            {
+              "components": {
+                "hair": "default"
+              },
+              "poses": [
+                {
+                  "id": "standing",
+                  "compatibleHeads": [
+                    "normal"
+                  ],
+                  "positions": {
+                    "Variant": [
+                      [
+                        "sprites/20y-dokis/natsuki/poses/1a.png"
+                      ],
+                      [
+                        "sprites/20y-dokis/natsuki/poses/2a.png"
+                      ],
+                      [
+                        "sprites/20y-dokis/natsuki/poses/3a.png"
+                      ],
+                      [
+                        "sprites/20y-dokis/natsuki/poses/4a.png"
+                      ],
+                      [
+                        "sprites/20y-dokis/natsuki/poses/1bl.png",
+                        "sprites/20y-dokis/natsuki/poses/1br.png"
+                      ],
+                      [
+                        "sprites/20y-dokis/natsuki/poses/1bl.png",
+                        "sprites/20y-dokis/natsuki/poses/2br.png"
+                      ],
+                      [
+                        "sprites/20y-dokis/natsuki/poses/2bl.png",
+                        "sprites/20y-dokis/natsuki/poses/1br.png"
+                      ],
+                      [
+                        "sprites/20y-dokis/natsuki/poses/2bl.png",
+                        "sprites/20y-dokis/natsuki/poses/2br.png"
+                      ]
+                    ]
+                  },
+                  "renderCommands": [
+                    {
+                      "type": "pose-part",
+                      "part": "Variant"
+                    },
+                    {
+                      "type": "head"
+                    }
+                  ],
+                  "previewSize": [
+                    960,
+                    960
+                  ],
+                  "previewOffset": [
+                    0,
+                    0
+                  ],
+                  "size": [
+                    960,
+                    960
+                  ]
+                },
+                {
+                  "id": "turned",
+                  "compatibleHeads": [
+                    "turned"
+                  ],
+                  "positions": {
+                    "Variant": [
+                      [
+                        "sprites/20y-dokis/natsuki/poses/3a-turned.png"
+                      ],
+                      [
+                        "sprites/20y-dokis/natsuki/poses/4a-turned.png"
+                      ]
+                    ]
+                  },
+                  "renderCommands": [
+                    {
+                      "type": "pose-part",
+                      "part": "Variant"
+                    },
+                    {
+                      "type": "head"
+                    }
+                  ],
+                  "previewSize": [
+                    960,
+                    960
+                  ],
+                  "previewOffset": [
+                    0,
+                    0
+                  ],
+                  "size": [
+                    960,
+                    960
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "williansx.dokis.mc.23",
+      "label": "MC (23)",
+      "chibi": "sprites/23y-dokis/mc/chibis/1.png",
+      "size": [
+        960,
+        960
+      ],
+      "heads": {
+        "normal": {
+          "variants": [
+            [
+              "sprites/23y-dokis/mc/expressions/aa.png"
+            ],
+            [
+              "sprites/23y-dokis/mc/expressions/aaa1.png"
+            ],
+            [
+              "sprites/23y-dokis/mc/expressions/bb.png"
+            ],
+            [
+              "sprites/23y-dokis/mc/expressions/bb1.png"
+            ],
+            [
+              "sprites/23y-dokis/mc/expressions/cc.png"
+            ],
+            [
+              "sprites/23y-dokis/mc/expressions/cc1.png"
+            ],
+            [
+              "sprites/23y-dokis/mc/expressions/dd.png"
+            ],
+            [
+              "sprites/23y-dokis/mc/expressions/dd1.png"
+            ],
+            [
+              "sprites/23y-dokis/mc/expressions/ee.png"
+            ],
+            [
+              "sprites/23y-dokis/mc/expressions/ee1.png"
+            ],
+            [
+              "sprites/23y-dokis/mc/expressions/f1.png"
+            ],
+            [
+              "sprites/23y-dokis/mc/expressions/ff.png"
+            ],
+            [
+              "sprites/23y-dokis/mc/expressions/g.png"
+            ],
+            [
+              "sprites/23y-dokis/mc/expressions/h.png"
+            ],
+            [
+              "sprites/23y-dokis/mc/expressions/h1.png"
+            ],
+            [
+              "sprites/23y-dokis/mc/expressions/i.png"
+            ],
+            [
+              "sprites/23y-dokis/mc/expressions/i1.png"
+            ],
+            [
+              "sprites/23y-dokis/mc/expressions/i5.png"
+            ],
+            [
+              "sprites/23y-dokis/mc/expressions/i6.png"
+            ],
+            [
+              "sprites/23y-dokis/mc/expressions/i7.png"
+            ],
+            [
+              "sprites/23y-dokis/mc/expressions/j.png"
+            ],
+            [
+              "sprites/23y-dokis/mc/expressions/j1.png"
+            ],
+            [
+              "sprites/23y-dokis/mc/expressions/k.png"
+            ],
+            [
+              "sprites/23y-dokis/mc/expressions/k1.png"
+            ],
+            [
+              "sprites/23y-dokis/mc/expressions/l.png"
+            ],
+            [
+              "sprites/23y-dokis/mc/expressions/l1.png"
+            ],
+            [
+              "sprites/23y-dokis/mc/expressions/m.png"
+            ],
+            [
+              "sprites/23y-dokis/mc/expressions/n.png"
+            ],
+            [
+              "sprites/23y-dokis/mc/expressions/o.png"
+            ],
+            [
+              "sprites/23y-dokis/mc/expressions/p.png"
+            ],
+            [
+              "sprites/23y-dokis/mc/expressions/q.png"
+            ],
+            [
+              "sprites/23y-dokis/mc/expressions/r.png"
+            ],
+            [
+              "sprites/23y-dokis/mc/expressions/s.png"
+            ],
+            [
+              "sprites/23y-dokis/mc/expressions/t.png"
+            ],
+            [
+              "sprites/23y-dokis/mc/expressions/u.png"
+            ],
+            [
+              "sprites/23y-dokis/mc/expressions/v.png"
+            ],
+            [
+              "sprites/23y-dokis/mc/expressions/w.png"
+            ],
+            [
+              "sprites/23y-dokis/mc/expressions/x.png"
+            ],
+            [
+              "sprites/23y-dokis/mc/expressions/y.png"
+            ],
+            [
+              "sprites/23y-dokis/mc/expressions/z.png"
+            ]
+          ],
+          "previewSize": [
+            941,
+            933
+          ],
+          "previewOffset": [
+            15,
+            25
+          ]
+        },
+        "normal-man-bun": {
+          "variants": [
+            [
+              "sprites/23y-dokis/mc/expressions-man-bun/a.png"
+            ],
+            [
+              "sprites/23y-dokis/mc/expressions-man-bun/a1.png"
+            ],
+            [
+              "sprites/23y-dokis/mc/expressions-man-bun/aa.png"
+            ],
+            [
+              "sprites/23y-dokis/mc/expressions-man-bun/aaa1.png"
+            ],
+            [
+              "sprites/23y-dokis/mc/expressions-man-bun/b.png"
+            ],
+            [
+              "sprites/23y-dokis/mc/expressions-man-bun/b1.png"
+            ],
+            [
+              "sprites/23y-dokis/mc/expressions-man-bun/bb.png"
+            ],
+            [
+              "sprites/23y-dokis/mc/expressions-man-bun/bb1.png"
+            ],
+            [
+              "sprites/23y-dokis/mc/expressions-man-bun/c.png"
+            ],
+            [
+              "sprites/23y-dokis/mc/expressions-man-bun/c1.png"
+            ],
+            [
+              "sprites/23y-dokis/mc/expressions-man-bun/cc.png"
+            ],
+            [
+              "sprites/23y-dokis/mc/expressions-man-bun/cc1.png"
+            ],
+            [
+              "sprites/23y-dokis/mc/expressions-man-bun/d.png"
+            ],
+            [
+              "sprites/23y-dokis/mc/expressions-man-bun/d1.png"
+            ],
+            [
+              "sprites/23y-dokis/mc/expressions-man-bun/dd.png"
+            ],
+            [
+              "sprites/23y-dokis/mc/expressions-man-bun/dd1.png"
+            ],
+            [
+              "sprites/23y-dokis/mc/expressions-man-bun/e.png"
+            ],
+            [
+              "sprites/23y-dokis/mc/expressions-man-bun/e1.png"
+            ],
+            [
+              "sprites/23y-dokis/mc/expressions-man-bun/ee.png"
+            ],
+            [
+              "sprites/23y-dokis/mc/expressions-man-bun/ee1.png"
+            ],
+            [
+              "sprites/23y-dokis/mc/expressions-man-bun/f.png"
+            ],
+            [
+              "sprites/23y-dokis/mc/expressions-man-bun/f1.png"
+            ],
+            [
+              "sprites/23y-dokis/mc/expressions-man-bun/ff.png"
+            ],
+            [
+              "sprites/23y-dokis/mc/expressions-man-bun/g.png"
+            ],
+            [
+              "sprites/23y-dokis/mc/expressions-man-bun/h.png"
+            ],
+            [
+              "sprites/23y-dokis/mc/expressions-man-bun/h1.png"
+            ],
+            [
+              "sprites/23y-dokis/mc/expressions-man-bun/i.png"
+            ],
+            [
+              "sprites/23y-dokis/mc/expressions-man-bun/i1.png"
+            ],
+            [
+              "sprites/23y-dokis/mc/expressions-man-bun/i5.png"
+            ],
+            [
+              "sprites/23y-dokis/mc/expressions-man-bun/i6.png"
+            ],
+            [
+              "sprites/23y-dokis/mc/expressions-man-bun/i7.png"
+            ],
+            [
+              "sprites/23y-dokis/mc/expressions-man-bun/j.png"
+            ],
+            [
+              "sprites/23y-dokis/mc/expressions-man-bun/j1.png"
+            ],
+            [
+              "sprites/23y-dokis/mc/expressions-man-bun/k.png"
+            ],
+            [
+              "sprites/23y-dokis/mc/expressions-man-bun/k1.png"
+            ],
+            [
+              "sprites/23y-dokis/mc/expressions-man-bun/l.png"
+            ],
+            [
+              "sprites/23y-dokis/mc/expressions-man-bun/l1.png"
+            ],
+            [
+              "sprites/23y-dokis/mc/expressions-man-bun/m.png"
+            ],
+            [
+              "sprites/23y-dokis/mc/expressions-man-bun/n.png"
+            ],
+            [
+              "sprites/23y-dokis/mc/expressions-man-bun/o.png"
+            ],
+            [
+              "sprites/23y-dokis/mc/expressions-man-bun/p.png"
+            ],
+            [
+              "sprites/23y-dokis/mc/expressions-man-bun/q.png"
+            ],
+            [
+              "sprites/23y-dokis/mc/expressions-man-bun/r.png"
+            ],
+            [
+              "sprites/23y-dokis/mc/expressions-man-bun/s.png"
+            ],
+            [
+              "sprites/23y-dokis/mc/expressions-man-bun/t.png"
+            ],
+            [
+              "sprites/23y-dokis/mc/expressions-man-bun/u.png"
+            ],
+            [
+              "sprites/23y-dokis/mc/expressions-man-bun/v.png"
+            ],
+            [
+              "sprites/23y-dokis/mc/expressions-man-bun/w.png"
+            ],
+            [
+              "sprites/23y-dokis/mc/expressions-man-bun/x.png"
+            ],
+            [
+              "sprites/23y-dokis/mc/expressions-man-bun/y.png"
+            ],
+            [
+              "sprites/23y-dokis/mc/expressions-man-bun/z.png"
+            ]
+          ],
+          "previewSize": [
+            940,
+            932
+          ],
+          "previewOffset": [
+            16,
+            26
+          ]
+        }
+      },
+      "styleGroups": [
+        {
+          "id": "williansx.dokis.mc.23.styles",
+          "styleComponents": [
+            {
+              "id": "hair",
+              "label": "Hairstyle",
+              "variants": {
+                "default": "Default",
+                "man-bun": "Man bun"
+              }
+            }
+          ],
+          "styles": [
+            {
+              "components": {
+                "hair": "default"
+              },
+              "poses": [
+                {
+                  "id": "standing",
+                  "compatibleHeads": [
+                    "normal"
+                  ],
+                  "positions": {
+                    "Variant": [
+                      [
+                        "sprites/23y-dokis/mc/poses/1a.png"
+                      ],
+                      [
+                        "sprites/23y-dokis/mc/poses/2a.png"
+                      ],
+                      [
+                        "sprites/23y-dokis/mc/poses/3a.png"
+                      ],
+                      [
+                        "sprites/23y-dokis/mc/poses/1bl.png",
+                        "sprites/23y-dokis/mc/poses/1br.png"
+                      ],
+                      [
+                        "sprites/23y-dokis/mc/poses/2bl.png",
+                        "sprites/23y-dokis/mc/poses/1br.png"
+                      ]
+                    ]
+                  },
+                  "renderCommands": [
+                    {
+                      "type": "pose-part",
+                      "part": "Variant"
+                    },
+                    {
+                      "type": "head"
+                    }
+                  ],
+                  "previewSize": [
+                    960,
+                    960
+                  ],
+                  "previewOffset": [
+                    0,
+                    0
+                  ],
+                  "size": [
+                    960,
+                    960
+                  ]
+                }
+              ]
+            },
+            {
+              "components": {
+                "hair": "man-bun"
+              },
+              "poses": [
+                {
+                  "id": "standing",
+                  "compatibleHeads": [
+                    "normal-man-bun"
+                  ],
+                  "positions": {
+                    "Variant": [
+                      [
+                        "sprites/23y-dokis/mc/poses-man-bun/1a.png"
+                      ],
+                      [
+                        "sprites/23y-dokis/mc/poses-man-bun/2a.png"
+                      ],
+                      [
+                        "sprites/23y-dokis/mc/poses-man-bun/2b.png"
+                      ],
+                      [
+                        "sprites/23y-dokis/mc/poses-man-bun/3a.png"
+                      ],
+                      [
+                        "sprites/23y-dokis/mc/poses-man-bun/1bl.png",
+                        "sprites/23y-dokis/mc/poses-man-bun/1br.png"
+                      ],
+                      [
+                        "sprites/23y-dokis/mc/poses-man-bun/2bl.png",
+                        "sprites/23y-dokis/mc/poses-man-bun/1br.png"
+                      ]
+                    ]
+                  },
+                  "renderCommands": [
+                    {
+                      "type": "pose-part",
+                      "part": "Variant"
+                    },
+                    {
+                      "type": "head"
+                    }
+                  ],
+                  "previewSize": [
+                    960,
+                    960
+                  ],
+                  "previewOffset": [
+                    0,
+                    0
+                  ],
+                  "size": [
+                    960,
+                    960
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "williansx.dokis.monika.23",
+      "label": "Monika (23)",
+      "chibi": "sprites/23y-dokis/monika/chibis/1.png",
+      "size": [
+        960,
+        960
+      ],
+      "heads": {
+        "normal": {
+          "variants": [
+            [
+              "sprites/23y-dokis/monika/expressions/a.png"
+            ],
+            [
+              "sprites/23y-dokis/monika/expressions/b.png"
+            ],
+            [
+              "sprites/23y-dokis/monika/expressions/c.png"
+            ],
+            [
+              "sprites/23y-dokis/monika/expressions/d.png"
+            ],
+            [
+              "sprites/23y-dokis/monika/expressions/e.png"
+            ],
+            [
+              "sprites/23y-dokis/monika/expressions/f.png"
+            ],
+            [
+              "sprites/23y-dokis/monika/expressions/g.png"
+            ],
+            [
+              "sprites/23y-dokis/monika/expressions/h.png"
+            ],
+            [
+              "sprites/23y-dokis/monika/expressions/i.png"
+            ],
+            [
+              "sprites/23y-dokis/monika/expressions/j.png"
+            ],
+            [
+              "sprites/23y-dokis/monika/expressions/k.png"
+            ],
+            [
+              "sprites/23y-dokis/monika/expressions/l.png"
+            ],
+            [
+              "sprites/23y-dokis/monika/expressions/m.png"
+            ],
+            [
+              "sprites/23y-dokis/monika/expressions/n.png"
+            ],
+            [
+              "sprites/23y-dokis/monika/expressions/o.png"
+            ],
+            [
+              "sprites/23y-dokis/monika/expressions/p.png"
+            ],
+            [
+              "sprites/23y-dokis/monika/expressions/q.png"
+            ],
+            [
+              "sprites/23y-dokis/monika/expressions/r.png"
+            ]
+          ],
+          "previewSize": [
+            409,
+            358
+          ],
+          "previewOffset": [
+            248,
+            0
+          ]
+        }
+      },
+      "styleGroups": [
+        {
+          "id": "williansx.dokis.monika.23.styles",
+          "styleComponents": [
+            {
+              "id": "hair",
+              "label": "Hairstyle",
+              "variants": {
+                "default": "Default"
+              }
+            }
+          ],
+          "styles": [
+            {
+              "components": {
+                "hair": "default"
+              },
+              "poses": [
+                {
+                  "id": "standing",
+                  "compatibleHeads": [
+                    "normal"
+                  ],
+                  "positions": {
+                    "Variant": [
+                      [
+                        "sprites/23y-dokis/monika/poses/1a.png"
+                      ],
+                      [
+                        "sprites/23y-dokis/monika/poses/2a.png"
+                      ],
+                      [
+                        "sprites/23y-dokis/monika/poses/3a.png"
+                      ],
+                      [
+                        "sprites/23y-dokis/monika/poses/5a.png"
+                      ],
+                      [
+                        "sprites/23y-dokis/monika/poses/1bl.png",
+                        "sprites/23y-dokis/monika/poses/1br.png"
+                      ],
+                      [
+                        "sprites/23y-dokis/monika/poses/1bl.png",
+                        "sprites/23y-dokis/monika/poses/2br.png"
+                      ],
+                      [
+                        "sprites/23y-dokis/monika/poses/1bl.png",
+                        "sprites/23y-dokis/monika/poses/3br.png"
+                      ],
+                      [
+                        "sprites/23y-dokis/monika/poses/2bl.png",
+                        "sprites/23y-dokis/monika/poses/1br.png"
+                      ],
+                      [
+                        "sprites/23y-dokis/monika/poses/2bl.png",
+                        "sprites/23y-dokis/monika/poses/2br.png"
+                      ],
+                      [
+                        "sprites/23y-dokis/monika/poses/2bl.png",
+                        "sprites/23y-dokis/monika/poses/3br.png"
+                      ],
+                      [
+                        "sprites/23y-dokis/monika/poses/3bl.png",
+                        "sprites/23y-dokis/monika/poses/1br.png"
+                      ],
+                      [
+                        "sprites/23y-dokis/monika/poses/3bl.png",
+                        "sprites/23y-dokis/monika/poses/2br.png"
+                      ],
+                      [
+                        "sprites/23y-dokis/monika/poses/3bl.png",
+                        "sprites/23y-dokis/monika/poses/3br.png"
+                      ]
+                    ]
+                  },
+                  "renderCommands": [
+                    {
+                      "type": "pose-part",
+                      "part": "Variant"
+                    },
+                    {
+                      "type": "head"
+                    }
+                  ],
+                  "previewSize": [
+                    960,
+                    960
+                  ],
+                  "previewOffset": [
+                    0,
+                    0
+                  ],
+                  "size": [
+                    960,
+                    960
+                  ]
+                },
+                {
+                  "id": "special",
+                  "compatibleHeads": [],
+                  "positions": {
+                    "Variant": [
+                      [
+                        "sprites/23y-dokis/monika/poses/4a.png"
+                      ],
+                      [
+                        "sprites/23y-dokis/monika/poses/4b.png"
+                      ]
+                    ]
+                  },
+                  "renderCommands": [
+                    {
+                      "type": "pose-part",
+                      "part": "Variant"
+                    }
+                  ],
+                  "previewSize": [
+                    960,
+                    960
+                  ],
+                  "previewOffset": [
+                    0,
+                    0
+                  ],
+                  "size": [
+                    960,
+                    960
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "williansx.dokis.sayori.23",
+      "label": "Sayori (23)",
+      "chibi": "sprites/23y-dokis/sayori/chibis/1.png",
+      "size": [
+        960,
+        960
+      ],
+      "heads": {
+        "normal": {
+          "variants": [
+            [
+              "sprites/23y-dokis/sayori/expressions/a.png"
+            ],
+            [
+              "sprites/23y-dokis/sayori/expressions/b.png"
+            ],
+            [
+              "sprites/23y-dokis/sayori/expressions/c.png"
+            ],
+            [
+              "sprites/23y-dokis/sayori/expressions/d.png"
+            ],
+            [
+              "sprites/23y-dokis/sayori/expressions/e.png"
+            ],
+            [
+              "sprites/23y-dokis/sayori/expressions/f.png"
+            ],
+            [
+              "sprites/23y-dokis/sayori/expressions/g.png"
+            ],
+            [
+              "sprites/23y-dokis/sayori/expressions/h.png"
+            ],
+            [
+              "sprites/23y-dokis/sayori/expressions/j.png"
+            ],
+            [
+              "sprites/23y-dokis/sayori/expressions/k.png"
+            ],
+            [
+              "sprites/23y-dokis/sayori/expressions/l.png"
+            ],
+            [
+              "sprites/23y-dokis/sayori/expressions/m.png"
+            ],
+            [
+              "sprites/23y-dokis/sayori/expressions/n.png"
+            ],
+            [
+              "sprites/23y-dokis/sayori/expressions/o.png"
+            ],
+            [
+              "sprites/23y-dokis/sayori/expressions/p.png"
+            ],
+            [
+              "sprites/23y-dokis/sayori/expressions/q.png"
+            ],
+            [
+              "sprites/23y-dokis/sayori/expressions/s.png"
+            ],
+            [
+              "sprites/23y-dokis/sayori/expressions/t.png"
+            ],
+            [
+              "sprites/23y-dokis/sayori/expressions/u.png"
+            ],
+            [
+              "sprites/23y-dokis/sayori/expressions/v.png"
+            ],
+            [
+              "sprites/23y-dokis/sayori/expressions/w.png"
+            ],
+            [
+              "sprites/23y-dokis/sayori/expressions/x.png"
+            ],
+            [
+              "sprites/23y-dokis/sayori/expressions/y.png"
+            ]
+          ],
+          "previewSize": [
+            332,
+            295
+          ],
+          "previewOffset": [
+            340,
+            89
+          ]
+        }
+      },
+      "styleGroups": [
+        {
+          "id": "williansx.dokis.sayori.23.styles",
+          "styleComponents": [
+            {
+              "id": "hair",
+              "label": "Hairstyle",
+              "variants": {
+                "default": "Default"
+              }
+            }
+          ],
+          "styles": [
+            {
+              "components": {
+                "hair": "default"
+              },
+              "poses": [
+                {
+                  "id": "standing",
+                  "compatibleHeads": [
+                    "normal"
+                  ],
+                  "positions": {
+                    "Variant": [
+                      [
+                        "sprites/23y-dokis/sayori/poses/1a.png"
+                      ],
+                      [
+                        "sprites/23y-dokis/sayori/poses/2a.png"
+                      ],
+                      [
+                        "sprites/23y-dokis/sayori/poses/4a.png"
+                      ],
+                      [
+                        "sprites/23y-dokis/sayori/poses/1bl.png",
+                        "sprites/23y-dokis/sayori/poses/1br.png"
+                      ],
+                      [
+                        "sprites/23y-dokis/sayori/poses/1bl.png",
+                        "sprites/23y-dokis/sayori/poses/2br.png"
+                      ],
+                      [
+                        "sprites/23y-dokis/sayori/poses/2bl.png",
+                        "sprites/23y-dokis/sayori/poses/1br.png"
+                      ],
+                      [
+                        "sprites/23y-dokis/sayori/poses/2bl.png",
+                        "sprites/23y-dokis/sayori/poses/2br.png"
+                      ]
+                    ]
+                  },
+                  "renderCommands": [
+                    {
+                      "type": "pose-part",
+                      "part": "Variant"
+                    },
+                    {
+                      "type": "head"
+                    }
+                  ],
+                  "previewSize": [
+                    960,
+                    960
+                  ],
+                  "previewOffset": [
+                    0,
+                    0
+                  ],
+                  "size": [
+                    960,
+                    960
+                  ]
+                },
+                {
+                  "id": "special",
+                  "compatibleHeads": [],
+                  "positions": {
+                    "Variant": [
+                      [
+                        "sprites/23y-dokis/sayori/poses/3a.png"
+                      ],
+                      [
+                        "sprites/23y-dokis/sayori/poses/3b.png"
+                      ],
+                      [
+                        "sprites/23y-dokis/sayori/poses/3c.png"
+                      ],
+                      [
+                        "sprites/23y-dokis/sayori/poses/3d.png"
+                      ]
+                    ]
+                  },
+                  "renderCommands": [
+                    {
+                      "type": "pose-part",
+                      "part": "Variant"
+                    }
+                  ],
+                  "previewSize": [
+                    960,
+                    960
+                  ],
+                  "previewOffset": [
+                    0,
+                    0
+                  ],
+                  "size": [
+                    960,
+                    960
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "williansx.dokis.yuri.23",
+      "label": "Yuri (23)",
+      "chibi": "sprites/23y-dokis/yuri/chibis/1.png",
+      "size": [
+        960,
+        960
+      ],
+      "heads": {
+        "normal": {
+          "variants": [
+            [
+              "sprites/23y-dokis/yuri/expressions/a.png"
+            ],
+            [
+              "sprites/23y-dokis/yuri/expressions/a2.png"
+            ],
+            [
+              "sprites/23y-dokis/yuri/expressions/b.png"
+            ],
+            [
+              "sprites/23y-dokis/yuri/expressions/b2.png"
+            ],
+            [
+              "sprites/23y-dokis/yuri/expressions/c.png"
+            ],
+            [
+              "sprites/23y-dokis/yuri/expressions/c2.png"
+            ],
+            [
+              "sprites/23y-dokis/yuri/expressions/d.png"
+            ],
+            [
+              "sprites/23y-dokis/yuri/expressions/d2.png"
+            ],
+            [
+              "sprites/23y-dokis/yuri/expressions/e.png"
+            ],
+            [
+              "sprites/23y-dokis/yuri/expressions/e2.png"
+            ],
+            [
+              "sprites/23y-dokis/yuri/expressions/f.png"
+            ],
+            [
+              "sprites/23y-dokis/yuri/expressions/g.png"
+            ],
+            [
+              "sprites/23y-dokis/yuri/expressions/h.png"
+            ],
+            [
+              "sprites/23y-dokis/yuri/expressions/i.png"
+            ],
+            [
+              "sprites/23y-dokis/yuri/expressions/j.png"
+            ],
+            [
+              "sprites/23y-dokis/yuri/expressions/k-old.png"
+            ],
+            [
+              "sprites/23y-dokis/yuri/expressions/k.png"
+            ],
+            [
+              "sprites/23y-dokis/yuri/expressions/l-old.png"
+            ],
+            [
+              "sprites/23y-dokis/yuri/expressions/l.png"
+            ],
+            [
+              "sprites/23y-dokis/yuri/expressions/m-old.png"
+            ],
+            [
+              "sprites/23y-dokis/yuri/expressions/m.png"
+            ],
+            [
+              "sprites/23y-dokis/yuri/expressions/n.png"
+            ],
+            [
+              "sprites/23y-dokis/yuri/expressions/o.png"
+            ],
+            [
+              "sprites/23y-dokis/yuri/expressions/p.png"
+            ],
+            [
+              "sprites/23y-dokis/yuri/expressions/q.png"
+            ],
+            [
+              "sprites/23y-dokis/yuri/expressions/r.png"
+            ],
+            [
+              "sprites/23y-dokis/yuri/expressions/s.png"
+            ],
+            [
+              "sprites/23y-dokis/yuri/expressions/t.png"
+            ],
+            [
+              "sprites/23y-dokis/yuri/expressions/u.png"
+            ],
+            [
+              "sprites/23y-dokis/yuri/expressions/v.png"
+            ],
+            [
+              "sprites/23y-dokis/yuri/expressions/w.png"
+            ],
+            [
+              "sprites/23y-dokis/yuri/expressions/y1.png"
+            ],
+            [
+              "sprites/23y-dokis/yuri/expressions/y2.png"
+            ],
+            [
+              "sprites/23y-dokis/yuri/expressions/y3.png"
+            ],
+            [
+              "sprites/23y-dokis/yuri/expressions/y4.png"
+            ],
+            [
+              "sprites/23y-dokis/yuri/expressions/y5.png"
+            ],
+            [
+              "sprites/23y-dokis/yuri/expressions/y6.png"
+            ],
+            [
+              "sprites/23y-dokis/yuri/expressions/y7.png"
+            ]
+          ],
+          "previewSize": [
+            338,
+            368
+          ],
+          "previewOffset": [
+            270,
+            9
+          ]
+        }
+      },
+      "styleGroups": [
+        {
+          "id": "williansx.dokis.yuri.23.styles",
+          "styleComponents": [
+            {
+              "id": "hair",
+              "label": "Hairstyle",
+              "variants": {
+                "default": "Default"
+              }
+            }
+          ],
+          "styles": [
+            {
+              "components": {
+                "hair": "default"
+              },
+              "poses": [
+                {
+                  "id": "standing",
+                  "compatibleHeads": [
+                    "normal"
+                  ],
+                  "positions": {
+                    "Variant": [
+                      [
+                        "sprites/23y-dokis/yuri/poses/1a.png"
+                      ],
+                      [
+                        "sprites/23y-dokis/yuri/poses/2a.png"
+                      ],
+                      [
+                        "sprites/23y-dokis/yuri/poses/3a.png"
+                      ],
+                      [
+                        "sprites/23y-dokis/yuri/poses/4a.png"
+                      ]
+                    ]
+                  },
+                  "renderCommands": [
+                    {
+                      "type": "pose-part",
+                      "part": "Variant"
+                    },
+                    {
+                      "type": "head"
+                    }
+                  ],
+                  "previewSize": [
+                    960,
+                    960
+                  ],
+                  "previewOffset": [
+                    0,
+                    0
+                  ],
+                  "size": [
+                    960,
+                    960
+                  ]
+                },
+                {
+                  "id": "bag",
+                  "compatibleHeads": [
+                    "normal"
+                  ],
+                  "positions": {
+                    "Variant": [
+                      [
+                        "sprites/23y-dokis/yuri/poses/1a-bag.png"
+                      ],
+                      [
+                        "sprites/23y-dokis/yuri/poses/2a-bag.png"
+                      ],
+                      [
+                        "sprites/23y-dokis/yuri/poses/3a-bag.png"
+                      ],
+                      [
+                        "sprites/23y-dokis/yuri/poses/4a-bag.png"
+                      ]
+                    ]
+                  },
+                  "renderCommands": [
+                    {
+                      "type": "pose-part",
+                      "part": "Variant"
+                    },
+                    {
+                      "type": "head"
+                    }
+                  ],
+                  "previewSize": [
+                    960,
+                    960
+                  ],
+                  "previewOffset": [
+                    0,
+                    0
+                  ],
+                  "size": [
+                    960,
+                    960
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "williansx.dokis.natsuki.23",
+      "label": "Natsuki (23)",
+      "chibi": "sprites/23y-dokis/natsuki/chibis/1.png",
+      "size": [
+        960,
+        960
+      ],
+      "heads": {
+        "normal": {
+          "variants": [
+            [
+              "sprites/23y-dokis/natsuki/expressions/a.png"
+            ],
+            [
+              "sprites/23y-dokis/natsuki/expressions/b.png"
+            ],
+            [
+              "sprites/23y-dokis/natsuki/expressions/c.png"
+            ],
+            [
+              "sprites/23y-dokis/natsuki/expressions/d.png"
+            ],
+            [
+              "sprites/23y-dokis/natsuki/expressions/e.png"
+            ],
+            [
+              "sprites/23y-dokis/natsuki/expressions/f.png"
+            ],
+            [
+              "sprites/23y-dokis/natsuki/expressions/g.png"
+            ],
+            [
+              "sprites/23y-dokis/natsuki/expressions/h.png"
+            ],
+            [
+              "sprites/23y-dokis/natsuki/expressions/i.png"
+            ],
+            [
+              "sprites/23y-dokis/natsuki/expressions/j.png"
+            ],
+            [
+              "sprites/23y-dokis/natsuki/expressions/k.png"
+            ],
+            [
+              "sprites/23y-dokis/natsuki/expressions/l.png"
+            ],
+            [
+              "sprites/23y-dokis/natsuki/expressions/m.png"
+            ],
+            [
+              "sprites/23y-dokis/natsuki/expressions/n.png"
+            ],
+            [
+              "sprites/23y-dokis/natsuki/expressions/o.png"
+            ],
+            [
+              "sprites/23y-dokis/natsuki/expressions/p.png"
+            ],
+            [
+              "sprites/23y-dokis/natsuki/expressions/q.png"
+            ],
+            [
+              "sprites/23y-dokis/natsuki/expressions/r.png"
+            ],
+            [
+              "sprites/23y-dokis/natsuki/expressions/s.png"
+            ],
+            [
+              "sprites/23y-dokis/natsuki/expressions/scream.png"
+            ],
+            [
+              "sprites/23y-dokis/natsuki/expressions/t.png"
+            ],
+            [
+              "sprites/23y-dokis/natsuki/expressions/u.png"
+            ],
+            [
+              "sprites/23y-dokis/natsuki/expressions/v.png"
+            ],
+            [
+              "sprites/23y-dokis/natsuki/expressions/w.png"
+            ],
+            [
+              "sprites/23y-dokis/natsuki/expressions/x.png"
+            ],
+            [
+              "sprites/23y-dokis/natsuki/expressions/y.png"
+            ],
+            [
+              "sprites/23y-dokis/natsuki/expressions/z.png"
+            ]
+          ],
+          "previewSize": [
+            418,
+            459
+          ],
+          "previewOffset": [
+            264,
+            5
+          ]
+        },
+        "turned": {
+          "variants": [
+            [
+              "sprites/23y-dokis/natsuki/expressions/2btc.png"
+            ],
+            [
+              "sprites/23y-dokis/natsuki/expressions/2btd.png"
+            ],
+            [
+              "sprites/23y-dokis/natsuki/expressions/2bte.png"
+            ],
+            [
+              "sprites/23y-dokis/natsuki/expressions/2btf.png"
+            ],
+            [
+              "sprites/23y-dokis/natsuki/expressions/2btg.png"
+            ],
+            [
+              "sprites/23y-dokis/natsuki/expressions/2bth.png"
+            ],
+            [
+              "sprites/23y-dokis/natsuki/expressions/2bti.png"
+            ],
+            [
+              "sprites/23y-dokis/natsuki/expressions/2ta.png"
+            ],
+            [
+              "sprites/23y-dokis/natsuki/expressions/2tb.png"
+            ],
+            [
+              "sprites/23y-dokis/natsuki/expressions/2tc.png"
+            ],
+            [
+              "sprites/23y-dokis/natsuki/expressions/2th.png"
+            ],
+            [
+              "sprites/23y-dokis/natsuki/expressions/2ti.png"
+            ]
+          ],
+          "previewSize": [
+            395,
+            459
+          ],
+          "previewOffset": [
+            241,
+            51
+          ]
+        }
+      },
+      "styleGroups": [
+        {
+          "id": "williansx.dokis.natsuki.23.styles",
+          "styleComponents": [
+            {
+              "id": "hair",
+              "label": "Hairstyle",
+              "variants": {
+                "default": "Default"
+              }
+            }
+          ],
+          "styles": [
+            {
+              "components": {
+                "hair": "default"
+              },
+              "poses": [
+                {
+                  "id": "standing",
+                  "compatibleHeads": [
+                    "normal"
+                  ],
+                  "positions": {
+                    "Variant": [
+                      [
+                        "sprites/23y-dokis/natsuki/poses/1a.png"
+                      ],
+                      [
+                        "sprites/23y-dokis/natsuki/poses/2a.png"
+                      ],
+                      [
+                        "sprites/23y-dokis/natsuki/poses/3a.png"
+                      ],
+                      [
+                        "sprites/23y-dokis/natsuki/poses/1bl.png",
+                        "sprites/23y-dokis/natsuki/poses/1br.png"
+                      ],
+                      [
+                        "sprites/23y-dokis/natsuki/poses/1bl.png",
+                        "sprites/23y-dokis/natsuki/poses/2br.png"
+                      ],
+                      [
+                        "sprites/23y-dokis/natsuki/poses/2bl.png",
+                        "sprites/23y-dokis/natsuki/poses/1br.png"
+                      ],
+                      [
+                        "sprites/23y-dokis/natsuki/poses/2bl.png",
+                        "sprites/23y-dokis/natsuki/poses/2br.png"
+                      ]
+                    ]
+                  },
+                  "renderCommands": [
+                    {
+                      "type": "pose-part",
+                      "part": "Variant"
+                    },
+                    {
+                      "type": "head"
+                    }
+                  ],
+                  "previewSize": [
+                    960,
+                    960
+                  ],
+                  "previewOffset": [
+                    0,
+                    0
+                  ],
+                  "size": [
+                    960,
+                    960
+                  ]
+                },
+                {
+                  "id": "turned",
+                  "compatibleHeads": [
+                    "turned"
+                  ],
+                  "positions": {
+                    "Variant": [
+                      [
+                        "sprites/23y-dokis/natsuki/poses/1a-turned.png"
+                      ],
+                      [
+                        "sprites/23y-dokis/natsuki/poses/2a-turned.png"
+                      ],
+                      [
+                        "sprites/23y-dokis/natsuki/poses/3a-turned.png"
+                      ],
+                      [
+                        "sprites/23y-dokis/natsuki/poses/1bl-turned.png",
+                        "sprites/23y-dokis/natsuki/poses/1br-turned.png"
+                      ],
+                      [
+                        "sprites/23y-dokis/natsuki/poses/1bl-turned.png",
+                        "sprites/23y-dokis/natsuki/poses/2br-turned.png"
+                      ],
+                      [
+                        "sprites/23y-dokis/natsuki/poses/2bl-turned.png",
+                        "sprites/23y-dokis/natsuki/poses/1br-turned.png"
+                      ],
+                      [
+                        "sprites/23y-dokis/natsuki/poses/2bl-turned.png",
+                        "sprites/23y-dokis/natsuki/poses/2br-turned.png"
+                      ]
+                    ]
+                  },
+                  "renderCommands": [
+                    {
+                      "type": "pose-part",
+                      "part": "Variant"
+                    },
+                    {
+                      "type": "head"
+                    }
+                  ],
+                  "previewSize": [
+                    960,
+                    960
+                  ],
+                  "previewOffset": [
+                    0,
+                    0
+                  ],
+                  "size": [
+                    960,
+                    960
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sprites": [
+    {
+      "id": "williansx.dokis.mc.20.chibi",
+      "label": "MC (20) Chibi",
+      "variants": [
+        [
+          "sprites/20y-dokis/mc/chibis/1.png"
+        ],
+        [
+          "sprites/20y-dokis/mc/chibis/2.png"
+        ]
+      ]
+    },
+    {
+      "id": "williansx.dokis.monika.20.chibi",
+      "label": "Monika (20) Chibi",
+      "variants": [
+        [
+          "sprites/20y-dokis/monika/chibis/1.png"
+        ],
+        [
+          "sprites/20y-dokis/monika/chibis/2.png"
+        ]
+      ]
+    },
+    {
+      "id": "williansx.dokis.sayori.20.chibi",
+      "label": "Sayori (20) Chibi",
+      "variants": [
+        [
+          "sprites/20y-dokis/sayori/chibis/1.png"
+        ],
+        [
+          "sprites/20y-dokis/sayori/chibis/2.png"
+        ]
+      ]
+    },
+    {
+      "id": "williansx.dokis.yuri.20.chibi",
+      "label": "Yuri (20) Chibi",
+      "variants": [
+        [
+          "sprites/20y-dokis/yuri/chibis/1.png"
+        ],
+        [
+          "sprites/20y-dokis/yuri/chibis/2.png"
+        ]
+      ]
+    },
+    {
+      "id": "williansx.dokis.natsuki.20.chibi",
+      "label": "Natsuki (20) Chibi",
+      "variants": [
+        [
+          "sprites/20y-dokis/natsuki/chibis/1.png"
+        ],
+        [
+          "sprites/20y-dokis/natsuki/chibis/2.png"
+        ]
+      ]
+    },
+    {
+      "id": "williansx.dokis.mc.23.chibi",
+      "label": "MC (23) Chibi",
+      "variants": [
+        [
+          "sprites/23y-dokis/mc/chibis/1.png"
+        ],
+        [
+          "sprites/23y-dokis/mc/chibis/2.png"
+        ]
+      ]
+    },
+    {
+      "id": "williansx.dokis.monika.23.chibi",
+      "label": "Monika (23) Chibi",
+      "variants": [
+        [
+          "sprites/23y-dokis/monika/chibis/1.png"
+        ],
+        [
+          "sprites/23y-dokis/monika/chibis/2.png"
+        ]
+      ]
+    },
+    {
+      "id": "williansx.dokis.sayori.23.chibi",
+      "label": "Sayori (23) Chibi",
+      "variants": [
+        [
+          "sprites/23y-dokis/sayori/chibis/1.png"
+        ],
+        [
+          "sprites/23y-dokis/sayori/chibis/2.png"
+        ]
+      ]
+    },
+    {
+      "id": "williansx.dokis.yuri.23.chibi",
+      "label": "Yuri (23) Chibi",
+      "variants": [
+        [
+          "sprites/23y-dokis/yuri/chibis/1.png"
+        ],
+        [
+          "sprites/23y-dokis/yuri/chibis/2.png"
+        ]
+      ]
+    },
+    {
+      "id": "williansx.dokis.natsuki.23.chibi",
+      "label": "Natsuki (23) Chibi",
+      "variants": [
+        [
+          "sprites/23y-dokis/natsuki/chibis/1.png"
+        ],
+        [
+          "sprites/23y-dokis/natsuki/chibis/2.png"
+        ]
+      ]
+    }
+  ]
+}
