@@ -1,0 +1,44 @@
+{
+  "pack": {
+    "id": "williansx.adult.dokis.20and23",
+    "name": "Adult Dokis - Ages 20 and 23",
+    "characters": [
+      "MC (20)",
+      "Monika (20)",
+      "Sayori (20)",
+      "Yuri (20)",
+      "Natsuki (20)",
+      "MC (23)",
+      "Monika (23)",
+      "Sayori (23)",
+      "Yuri (23)",
+      "Natsuki (23)"
+    ],
+    "authors": [
+      "WillianSX"
+    ],
+    "kind": [
+      "Characters",
+      "Sprites"
+    ],
+    "source": "https://www.reddit.com/r/DDLC/comments/1kjf8el/ddlc_sprites_for_all_dokis_by_me/",
+    "dddg2Path": "https://imbluecarti1629.github.io/testing67/Adult-Dokis-test67/index.json",
+    "description": "Ten adult character versions, with interchangeable expressions and poses, and chibis.",
+    "preview": [
+      "https://imbluecarti1629.github.io/testing67/Adult-Dokis-test67/preview.png"
+    ],
+    "searchWords": [
+      "adult",
+      "20y",
+      "23y",
+      "MC",
+      "Monika",
+      "Sayori",
+      "Yuri",
+      "Natsuki"
+    ]
+  },
+  "authors": {
+    "WillianSX": {}
+  }
+}
